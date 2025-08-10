@@ -19,7 +19,7 @@ export default function App(){
                 <Contact />
             </main>
             <footer className="text-center py-6 text-sm text-slate-400">
-                © {new Date().getFullYear()} Gaurav Singh Bisht — Built with ❤️
+                © {new Date().getFullYear()} Priyanka Bisht — Built with ❤️
             </footer>
         </div>
     )

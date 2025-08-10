@@ -1,6 +1,6 @@
 import React from 'react'
 import { motion } from 'framer-motion'
-import resumeFile from '../assets/resume.pdf' // adjust path if needed
+import resumeFile from '../assets/Resume 2024.pdf' // adjust path if needed
 
 export default function Hero() {
     return (
@@ -47,7 +47,7 @@ export default function Hero() {
                         </a>
                         <a
                             href={resumeFile}
-                            download="Gaurav_Singh_Bisht_Resume.pdf"
+                            download="Priyanka_Bisht_resume.pdf"
                             className="inline-block rounded-lg bg-pink-500 px-5 py-2 text-sm font-medium shadow hover:scale-105 transform transition"
                         >
                             Download Resume

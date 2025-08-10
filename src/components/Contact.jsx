@@ -1,6 +1,6 @@
 import React from 'react'
 import { motion } from 'framer-motion'
-import resumePDF from '../assets/resume.pdf' // adjust path if needed
+import resumePDF from '../assets/Resume 2024.pdf' // adjust path if needed
 
 export default function Contact() {
     return (
@@ -34,7 +34,7 @@ export default function Contact() {
                 >
                     <a
                         href={resumePDF}
-                        download="Gaurav_Singh_Resume.pdf"
+                        download="Priyanka_Bisht_resume.pdf"
                         className="px-6 py-3 bg-indigo-600 text-white rounded-md shadow-md hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition"
                     >
                         Download Resume
